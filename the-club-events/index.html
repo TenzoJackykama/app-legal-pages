@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Assistenza e contatti per l'app The Club Events">
+  <title>Supporto — The Club Events</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #0d0b0b;
+      --surface: #1a1616;
+      --card: #232323;
+      --text: #f5f5f5;
+      --muted: #b3b3b3;
+      --accent: #e57c1e;
+      --border: #2c2c2c;
+      --max: 40rem;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      background: radial-gradient(ellipse 80% 50% at 50% -20%, #3a2818 0%, var(--bg) 55%);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    main {
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 3rem 1.5rem 4rem;
+    }
+    .badge {
+      display: inline-block;
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 0.75rem;
+    }
+    h1 {
+      font-size: 2rem;
+      font-weight: 700;
+      margin: 0 0 0.75rem;
+      letter-spacing: -0.03em;
+    }
+    .lead { color: var(--muted); font-size: 1.05rem; margin-bottom: 2rem; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 1.5rem 1.25rem;
+      margin-bottom: 1rem;
+    }
+    .card h2 {
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin: 0 0 0.5rem;
+    }
+    .card p { margin: 0; }
+    a.button {
+      display: inline-block;
+      margin-top: 0.75rem;
+      background: var(--accent);
+      color: #0d0b0b;
+      font-weight: 700;
+      text-decoration: none;
+      padding: 0.65rem 1.1rem;
+      border-radius: 12px;
+    }
+    footer {
+      margin-top: 2.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--border);
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+    footer a { color: var(--accent); }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="badge">The Club</div>
+    <h1>The Club Events</h1>
+    <p class="lead">
+      Assistenza per l’app di gestione eventi e prenotazioni del club.
+      Per problemi di accesso, prenotazioni o funzionalità admin, scrivici: rispondiamo via email.
+    </p>
+
+    <div class="card">
+      <h2>Contatto supporto</h2>
+      <p>
+        <strong>Andrea Bulla</strong><br>
+        <a href="mailto:andreabulla71@gmail.com">andreabulla71@gmail.com</a>
+      </p>
+      <a class="button" href="mailto:andreabulla71@gmail.com?subject=Supporto%20The%20Club%20Events">Invia email</a>
+    </div>
+
+    <div class="card">
+      <h2>Cosa include l’app</h2>
+      <p>
+        Registrazione e accesso membri, elenco eventi, prenotazioni con dettagli ospiti,
+        strumenti amministrativi per staff e club (PDF, pass ingresso dove attivato).
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>Privacy</h2>
+      <p>
+        Leggi come trattiamo i dati personali nella
+        <a href="privacy.html">Privacy Policy</a>.
+      </p>
+    </div>
+
+    <footer>
+      © 2026 Andrea Bulla · <a href="privacy.html">Privacy Policy</a>
+    </footer>
+  </main>
+</body>
+</html>
